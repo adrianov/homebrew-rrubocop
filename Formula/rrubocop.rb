@@ -1,8 +1,8 @@
 class Rrubocop < Formula
   desc "Fast RuboCop-compatible Ruby linter in Rust"
   homepage "https://github.com/adrianov/rrubocop"
-  url "https://github.com/adrianov/rrubocop/archive/refs/tags/v0.8.18.tar.gz"
-  sha256 "b3a19071ccfe97e6b3ebebe91da855e1861a5932ed58c146698f0910e7941589"
+  url "https://github.com/adrianov/rrubocop/archive/refs/tags/v0.8.19.tar.gz"
+  sha256 "7ca776854f33399357ee34708b03ed46255d80e7bea13fa2ed653b9e27ec8e36"
   license "GPL-3.0-or-later"
   head "https://github.com/adrianov/rrubocop.git", branch: "main"
 
